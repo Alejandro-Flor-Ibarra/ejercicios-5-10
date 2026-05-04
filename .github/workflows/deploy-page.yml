@@ -32,4 +32,5 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v2
       - name: Show deployment URL
-        run: echo "Sitio en produccion URL: ${{ steps.deployment.outputs.page_url }}"
+        run: |
+          echo "Sitio en produccion URL: ${{ steps.deployment.outputs.page_url }}"
